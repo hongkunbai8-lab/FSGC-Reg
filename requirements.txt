@@ -1,0 +1,11 @@
+# Tested on Windows x86-64 with CPython 3.10.6.
+# Inference, evaluation and sensitivity analysis
+numpy==2.2.6
+scipy==1.15.3
+open3d==0.19.0
+# External LAS and PLY sampling checks
+laspy==2.7.0
+pandas==2.3.3
+# Training and comparison branches. CPU PyTorch 2.8.0+cpu was used.
+torch==2.8.0
+cloth-simulation-filter==1.1.7

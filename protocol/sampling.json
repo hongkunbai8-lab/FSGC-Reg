@@ -1,0 +1,242 @@
+[
+  {
+    "dataset_id": "BR02_1",
+    "full_TLS": 3757644,
+    "full_ULS": 1555686,
+    "TLS_centroid": [
+      478159.6475297807,
+      5428901.818497468,
+      260.09234367576016
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "af44f2644f6c06f4b432025b602e5515c0d2fb9bab1f76952b66bc875cd54ae5",
+    "TLS_eval_original_sha256": "97bfc02c7114a832dbb83f92dd877db1ce4bc72cffbb5db4cc01f3a5f1d74200",
+    "ULS_sha256": "3e50ab8d669ec9058e6e5aa76e7e4885d91ffa1db0643244dc33675a8a715d30"
+  },
+  {
+    "dataset_id": "BR02_2",
+    "full_TLS": 1235452,
+    "full_ULS": 1416535,
+    "TLS_centroid": [
+      478183.8462532908,
+      5428855.34699486,
+      269.1745068977542
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "a00fb53f43c3df3fc5144b58fc6f5c044fa0790566e6653c05a9b3dddea6aab2",
+    "TLS_eval_original_sha256": "f8f559bde3f8898f7daf10f3043a52fcdd37f41592e35d9af544121bbed1a3c9",
+    "ULS_sha256": "6a025bf737b984bb82426e4f3cad4eaad7eb6f5d1adbf37bff7fe0e273d488e0"
+  },
+  {
+    "dataset_id": "BR02_3",
+    "full_TLS": 1437396,
+    "full_ULS": 776310,
+    "TLS_centroid": [
+      478144.1285160673,
+      5428831.507740812,
+      269.93814955996964
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "f542e7e90472844d23a01075ce2bc0b7e1633ac54c50bde97521aca008d98fce",
+    "TLS_eval_original_sha256": "52b6999c1abb835c9081cdea874d0f74556dd45bfd26a3027746813c04e53f3a",
+    "ULS_sha256": "b52c35ca28ee94e4e585f8ff573f414d9c26a77197137eb88811600ad6fc23fd"
+  },
+  {
+    "dataset_id": "BR03_1",
+    "full_TLS": 79181,
+    "full_ULS": 1636864,
+    "TLS_centroid": [
+      478125.05576943594,
+      5429156.059122327,
+      256.8156991122326
+    ],
+    "TLS_reg": 79181,
+    "TLS_eval": 79181,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "f8b7d2be4d5898b09d08ebe6c8c9edbff33ef19213975003dce578899581e656",
+    "TLS_eval_original_sha256": "f8b7d2be4d5898b09d08ebe6c8c9edbff33ef19213975003dce578899581e656",
+    "ULS_sha256": "97f07608c4e62f5e72b3d156ef3b7fd0f3b014cd15b349acd67c561ba2d3a7f5"
+  },
+  {
+    "dataset_id": "BR03_2",
+    "full_TLS": 18253472,
+    "full_ULS": 1905069,
+    "TLS_centroid": [
+      478057.48327417485,
+      5429173.243706708,
+      235.6520674187237
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "a0f5575db5becb866a674d74f4155b4e8d85c79b33a9160d05d10e3055323f30",
+    "TLS_eval_original_sha256": "fa718efa41bbd518880cfe0f686d421347ea079e2082c95b0060ccfb9e0b3dff",
+    "ULS_sha256": "941048a6d6daa173198c860734507726abdd4ac0f3ed5ba1521ae0c7015f47c8"
+  },
+  {
+    "dataset_id": "BR03_3",
+    "full_TLS": 11308590,
+    "full_ULS": 1851506,
+    "TLS_centroid": [
+      478066.7013697464,
+      5429138.142049662,
+      237.490126378369
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "beed42a1bf7718115e404cb077e0a4e3fab80c890f7961fc310772c3eb37fe58",
+    "TLS_eval_original_sha256": "3dbb632025f4f598631137e05100e3255c59463f7da70909bfed4dafa2ecdad8",
+    "ULS_sha256": "b3e162e50a23d9c5dc9409070bd1bf4b6bfdfde014fc6be15d5e5d8a41e04a4b"
+  },
+  {
+    "dataset_id": "BR06_1",
+    "full_TLS": 29221163,
+    "full_ULS": 1482751,
+    "TLS_centroid": [
+      479274.4940944673,
+      5427227.4986403,
+      335.89272506588026
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "78bb2057ba09b13318143ab4d92090b601d812629c3eb635fadb99ccb7cde046",
+    "TLS_eval_original_sha256": "f253a94022c3fe8d5684448e341f4afaf7c711b9dadad0755e946f4926323c36",
+    "ULS_sha256": "61bc60f527ce12d13b49fe51c28381350f09e2be7f353bac2839e205dffa9edf"
+  },
+  {
+    "dataset_id": "BR06_2",
+    "full_TLS": 2763183,
+    "full_ULS": 2241704,
+    "TLS_centroid": [
+      479256.8370260047,
+      5427251.025495747,
+      333.2131347030802
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "f4cee9ab653e2c4f4ecddd399f725b1ddea09a94bfc184af6d569853da8e8001",
+    "TLS_eval_original_sha256": "f4ead4901bb7aaebe9f3c529226a967ed459637ae6ef93766919e807b2f10785",
+    "ULS_sha256": "fce29d1d0280349d042bfb0b29100da1ed03a9d8444bae7d124dee2540337eae"
+  },
+  {
+    "dataset_id": "BR06_3",
+    "full_TLS": 10817705,
+    "full_ULS": 1478569,
+    "TLS_centroid": [
+      479249.97365196614,
+      5427214.881398785,
+      324.10548485290894
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "165cfbad37c816806f079e4d927877262b3e78cab13f725353447d1d1b34044c",
+    "TLS_eval_original_sha256": "7cb2a82a2ea6ace661c78bbc2cbd7d231b29d8554cc01b8b4fc42283b98e496f",
+    "ULS_sha256": "5d8d9da0650a3aa448d60e0143eb441752ac879c63f9eaa9df9486ea01b6da69"
+  },
+  {
+    "dataset_id": "KA10_1",
+    "full_TLS": 28770794,
+    "full_ULS": 1386585,
+    "TLS_centroid": [
+      457332.9619541701,
+      5430836.368155293,
+      169.1003260815947
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "ee2d29b5e3c686190e7c74d4966ebaa923cd78f31be4db788d2e32b8c1c4ebf7",
+    "TLS_eval_original_sha256": "5e258ee6bd6d2f634a3839e70aeed6d02035585079899491b714272590a16e5b",
+    "ULS_sha256": "45c488e723204671e4b58bfb0cba1c8138a493db45d0711f23992d17487be73c"
+  },
+  {
+    "dataset_id": "KA10_2",
+    "full_TLS": 30615486,
+    "full_ULS": 1549880,
+    "TLS_centroid": [
+      457316.94444293424,
+      5430856.34870696,
+      166.36673720434115
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "e2201cb6b3e7a283b40c06710709daf13937d25608c05cbd14153e3c294c8b95",
+    "TLS_eval_original_sha256": "c346f02eb7808e06d08e9a4aa684171a44161590f39460c934ab4fe474eb6d98",
+    "ULS_sha256": "7e227440fd3d1a2bb7f6027876254115a631ea1d17ffc18a9dbb1cfb346e265c"
+  },
+  {
+    "dataset_id": "KA10_3",
+    "full_TLS": 36911755,
+    "full_ULS": 1651931,
+    "TLS_centroid": [
+      457303.62123367394,
+      5430822.7207300775,
+      168.75613658188624
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "41fc923c596842468fb17d2c68ca1d8ad4587860ab1ff74355ae51128072e48d",
+    "TLS_eval_original_sha256": "b8980edd722b5b30e3a4a243523fdec85e515dac2c3c3b6803bc103c674ee49d",
+    "ULS_sha256": "0c4aadf17476ca3bc834ae593fd5070c82fb120b702115790bdbf76ef11937c0"
+  },
+  {
+    "dataset_id": "SP02_1",
+    "full_TLS": 86939889,
+    "full_ULS": 971356,
+    "TLS_centroid": [
+      474878.7239645351,
+      5429723.475894906,
+      281.91428812091016
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "d81c839294347d1b4bb3194b359fd33edcf5875e6484a42745261439b1bc6be9",
+    "TLS_eval_original_sha256": "cfd773dfd7b69cf55aec49778fef8d2374b4e2961b40220665b034f00c10a8a5",
+    "ULS_sha256": "6ccd04c757115bc5e5195dca9873ef93d4dbe9ccb74b5b4dd47d7a7c2dd37f83"
+  },
+  {
+    "dataset_id": "SP02_2",
+    "full_TLS": 10870924,
+    "full_ULS": 704161,
+    "TLS_centroid": [
+      474895.57223188883,
+      5429709.321845335,
+      283.8032940437693
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "b5b16f03ea037611f0a967569f5348bb8115f5f7a5b221f54c03d6708f4d55bb",
+    "TLS_eval_original_sha256": "5f7172a462989cd22022d1db00eff48ee1b75a3b427a8c5d40bea828bbad714e",
+    "ULS_sha256": "f947b42c27c31fef408ba9af1a7a5be6795d7dbbad7b2b6bd3ad087d43c00c0b"
+  },
+  {
+    "dataset_id": "SP02_3",
+    "full_TLS": 2416046,
+    "full_ULS": 1277077,
+    "TLS_centroid": [
+      474853.67562461476,
+      5429730.678921134,
+      287.5364544257194
+    ],
+    "TLS_reg": 500000,
+    "TLS_eval": 200000,
+    "ULS_reg": 500000,
+    "TLS_reg_original_sha256": "3adc4a1a656837744277642db9f7eaac6ae1199d14f0f5b5e400cca80a08a583",
+    "TLS_eval_original_sha256": "54c90fe4e51ef0840db2d1e72eb32e004903d32c0e80c17d66e1e606a5745235",
+    "ULS_sha256": "f7ea30e0ac14d73bceedb741f00e2af7a0c7a43f358fd6aba230c64a1e33b72d"
+  }
+]
